@@ -152,6 +152,7 @@ If you are reading the survey while building a system, the tables below are inte
 | Hitter: A Humanoid Table Tennis Robot via Hierarchical Planning and Learning | arXiv | 2025 | Skill hierarchy for sports interaction | [Paper](https://arxiv.org/abs/2508.21043) |
 | SEEC: Stable End-Effector Control with Model-Enhanced Residual Learning for Humanoid Loco-Manipulation | arXiv | 2025 | Stable end-effector control | [Paper](https://arxiv.org/abs/2509.21231) / [Project](https://seec-humanoid.github.io/) |
 | DemoHLM: From One Demonstration to Generalizable Humanoid Loco-Manipulation | arXiv | 2025 | One-shot demonstration to generalization | [Paper](https://arxiv.org/abs/2510.11258) |
+| SplitAdapter: Load-Aware Humanoid Loco-Manipulation via Factorized Adaptation | arXiv | 2026 | Load- and dynamics-aware factorized adaptation for sim-to-real loco-manipulation | [Paper](https://arxiv.org/abs/2606.03297) |
 
 ## Multimodal Learning-based Control
 
@@ -171,6 +172,7 @@ If you are reading the survey while building a system, the tables below are inte
 | Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer | arXiv | 2025 | Vision-based pixel-to-action transfer | [Paper](https://arxiv.org/abs/2512.01061) |
 | FRoM-W1: Towards General Humanoid Whole-Body Control with Language Instructions | arXiv | 2026 | Language-conditioned general WBC | [Paper](https://arxiv.org/abs/2601.12799) |
 | HumanX: Toward Agile and Generalizable Humanoid Interaction Skills from Human Videos | arXiv | 2026 | Large-scale human-video-driven interaction skill learning | [Paper](https://arxiv.org/abs/2602.02473) |
+| SafeFlow: Real-Time Text-Driven Humanoid Whole-Body Control via Physics-Guided Rectified Flow and Selective Safety Gating | arXiv | 2026 | Text-to-action whole-body control with physics-guided rectified flow and safety gating | [Paper](https://arxiv.org/abs/2603.23983) |
 
 ## Motion Data, Retargeting, and Perception Assets
 
